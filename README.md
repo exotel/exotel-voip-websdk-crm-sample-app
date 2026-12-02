@@ -82,3 +82,10 @@ You must pass call events handler, registeration event handler (optional) and se
 
 This project is licensed under the Apache-2.0 License. See the [LICENSE](https://apache.org/licenses/LICENSE-2.0) file for details.
 
+
+### Web performance metrics
+
+The npm-sample-app demo uses web-vitals 6, including INP in place of FID.
+After installing dependencies from the company Nexus registry, run
+`cd npm-sample-app && CI=true npm test -- --watchAll=false --runInBand reportWebVitals.test.js`
+to verify metric callback registration, and `npm run build` to build the demo.
